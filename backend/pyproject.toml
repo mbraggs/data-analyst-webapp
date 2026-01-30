@@ -1,0 +1,19 @@
+[project]
+name = "data-analyst-webapp"
+version = "1.0.0"
+description = "Web-based data analysis and visualization platform"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "pandas>=2.2.0",
+    "plotly>=5.18.0",
+    "openpyxl>=3.1.2",
+    "aiofiles>=23.2.1",
+    "python-multipart>=0.0.9",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
